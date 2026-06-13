@@ -1,0 +1,7 @@
+[
+  {"id": "numeri", "name": "Numeri", "subject": "math",       "active": true},
+  {"id": "lexi",   "name": "Lexi",   "subject": "reading",    "active": false},
+  {"id": "nova",   "name": "Nova",   "subject": "science",    "active": false},
+  {"id": "logic",  "name": "Logic",  "subject": "strategy",   "active": false},
+  {"id": "pixel",  "name": "Pixel",  "subject": "creativity", "active": false}
+]

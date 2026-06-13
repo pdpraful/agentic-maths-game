@@ -1,0 +1,35 @@
+# Project-specific files
+._ONBOARDING.md
+._PROGRESS.md
+._README.md
+# Directories
+.kiro/
+.playwright-mcp/
+.superpowers/
+.vscode/
+# Ignore all files starting with ._
+._*
+# macOS metadata files (optional)
+.DS_Store
+.AppleDouble
+.LSOverride
+
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.python-version
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+venv/
+.venv/
+env/
+
+*.db
+*.db-shm
+*.db-wal
+
+If you want to ignore all hidden AI/tooling folders while still keeping .gitignore, I can give you a more comprehensive version as well.
+.env

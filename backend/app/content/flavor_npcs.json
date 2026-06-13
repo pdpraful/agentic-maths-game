@@ -1,0 +1,58 @@
+{
+  "zone1_farmer": {
+    "npc_name": "Farmer Pip",
+    "scripted": [
+      "The harvest is looking great this year!",
+      "Need some help counting apples? I picked 3 plus 4 today!",
+      "Adding up my crops keeps me busy all morning."
+    ]
+  },
+  "zone1_shepherd": {
+    "npc_name": "Shepherd Bo",
+    "scripted": [
+      "My sheep keep wandering off! Can you count them?",
+      "Baa! That means hello in sheep language.",
+      "I had 5 sheep, then 3 more came back. That's a good day!"
+    ]
+  },
+  "zone1_guard": {
+    "npc_name": "Guard Callum",
+    "scripted": [
+      "Welcome to Sunny Meadow! I keep watch day and night.",
+      "I count every traveler who passes through. Safety first!",
+      "Two patrols in the morning plus two at night. That's my routine."
+    ]
+  },
+  "zone2_fisher": {
+    "npc_name": "Fisher Coral",
+    "scripted": [
+      "The river is full of fish today! But some keep swimming away.",
+      "I caught 10 fish, but 4 flopped back in. Subtraction is tricky!",
+      "Patience is the secret to fishing... and math."
+    ]
+  },
+  "zone2_merchant": {
+    "npc_name": "Merchant Tally",
+    "scripted": [
+      "Welcome to my bridge shop! Everything has a price.",
+      "I started with 12 gems and sold 5. Business is good!",
+      "Subtraction helps me keep track of my stock."
+    ]
+  },
+  "zone3_miner": {
+    "npc_name": "Miner Flint",
+    "scripted": [
+      "These crystals are beautiful! Each one sparkles differently.",
+      "I found 3 crystals, then 2 more, but lost 1. Math gets mixed up down here!",
+      "Watch your step — the cave floor is full of surprises."
+    ]
+  },
+  "zone3_scholar": {
+    "npc_name": "Scholar Lumen",
+    "scripted": [
+      "I study the ancient crystal patterns. They hold mathematical secrets!",
+      "Add, subtract, multiply — the crystals teach all operations.",
+      "Knowledge is the greatest treasure in any cave."
+    ]
+  }
+}

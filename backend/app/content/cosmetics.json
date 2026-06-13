@@ -1,0 +1,10 @@
+[
+  {"id": "outfit_default", "slot": "outfit",    "label": "Adventurer Outfit", "cost": 0,  "source": "quest"},
+  {"id": "hair_default",   "slot": "hair",      "label": "Classic Hair",      "cost": 0,  "source": "quest"},
+  {"id": "outfit_meadow",  "slot": "outfit",    "label": "Meadow Outfit",     "cost": 0,  "source": "quest"},
+  {"id": "hair_river",     "slot": "hair",      "label": "River Braid",       "cost": 0,  "source": "quest"},
+  {"id": "crown_crystal",  "slot": "accessory", "label": "Crystal Crown",     "cost": 0,  "source": "quest"},
+  {"id": "outfit_star",    "slot": "outfit",    "label": "Star Outfit",       "cost": 20, "source": "shop"},
+  {"id": "hair_sunny",     "slot": "hair",      "label": "Sunny Ponytail",    "cost": 15, "source": "shop"},
+  {"id": "cape_sky",       "slot": "accessory", "label": "Sky Cape",          "cost": 30, "source": "shop"}
+]

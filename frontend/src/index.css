@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+html, body, #root { height: 100%; margin: 0; background: #0b1020; }
+
+/* Pixel art: keep tiles crisp when the 480x270 canvas is upscaled to the TV.
+   Without this the browser smooths the scale and everything looks blurry. */
+canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}

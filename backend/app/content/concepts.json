@@ -1,0 +1,11 @@
+[
+  {"id": "add_within_10",          "track": "addition",    "order": 1, "label": "Addition within 10"},
+  {"id": "add_within_20",          "track": "addition",    "order": 2, "label": "Addition within 20"},
+  {"id": "add_two_digit_one_digit","track": "addition",    "order": 3, "label": "Two-digit + one-digit"},
+  {"id": "add_two_digit_no_carry", "track": "addition",    "order": 4, "label": "Two-digit addition, no carry"},
+  {"id": "add_two_digit_carry",    "track": "addition",    "order": 5, "label": "Two-digit addition with carry"},
+  {"id": "sub_within_10",          "track": "subtraction", "order": 1, "label": "Subtraction within 10"},
+  {"id": "sub_within_20",          "track": "subtraction", "order": 2, "label": "Subtraction within 20"},
+  {"id": "sub_two_digit_no_borrow","track": "subtraction", "order": 3, "label": "Two-digit subtraction, no borrow"},
+  {"id": "sub_two_digit_borrow",   "track": "subtraction", "order": 4, "label": "Two-digit subtraction with borrow"}
+]
